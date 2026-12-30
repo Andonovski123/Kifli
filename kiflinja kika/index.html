@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Домашни Кифлиња и Погачи</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #2e7d32; /* Зелена позадина */
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #1b5e20;
+            text-align: center;
+            padding: 40px 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 1px;
+        }
+        header p {
+            font-size: 1.2em;
+            color: #c8e6c9;
+            margin-top: 10px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .center-box {
+            text-align: center;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #81c784;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        .card {
+            background-color: #388e3c;
+            border: 1px solid #66bb6a;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            transition: transform 0.2s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border: 2px solid #c8e6c9;
+        }
+        .card h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.5em;
+            color: #fffde7;
+        }
+        .card p {
+            font-size: 0.95em;
+            color: #e8f5e9;
+            margin: 0 0 15px 0;
+        }
+        .price {
+            font-size: 1.6em;
+            font-weight: bold;
+            color: #ffeb3b;
+            margin-top: auto;
+        }
+        .contact-section {
+            background-color: #1b5e20;
+            border-radius: 12px;
+            padding: 35px 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .contact-info {
+            font-size: 1.2em;
+            margin: 15px 0;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #ffeb3b;
+            color: #1b5e20;
+            padding: 12px 28px;
+            margin: 10px 8px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.2s;
+        }
+        .btn:hover {
+            background-color: #fdd835;
+        }
+        .btn-instagram {
+            background-color: #e1306c;
+            color: #ffffff;
+        }
+        .btn-instagram:hover {
+            background-color: #c13584;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #c8e6c9;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Топли Домашни Кифлиња и Погачи</h1>
+        <p>Свежо печени секој ден по традиционален рецепт — Битола</p>
+    </header>
+
+    <div class="container">
+        <div class="center-box">
+            <h2 class="section-title">Нашиот Ценовник</h2>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Кифли -->
+            <div class="card">
+                <img src="kifli.jpg" alt="Домашни кифлиња">
+                <h3>Домашни Кифли</h3>
+                <p>Меки и вкусни кифли со сирење, кашкавал или празни по ваша желба.</p>
+                <div class="price">400 ден. / кг</div>
+            </div>
+
+            <!-- Посни кифли -->
+            <div class="card">
+                <img src="kifli.jpg" alt="Посни кифлиња">
+                <h3>Посни Кифли</h3>
+                <p>Подготвени без млечни производи и јајца, идеални за пости и слави.</p>
+                <div class="price">350 ден. / кг</div>
+            </div>
+
+            <!-- Погачи -->
+            <div class="card">
+                <img src="pogaca.jpg" alt="Домашна погача">
+                <h3>Домашни Погачи</h3>
+                <p>Крцкави однадвор, меки однатре. Достапни за слави, крштевки и прослави.</p>
+                <div class="price">500 ден. / парче</div>
+            </div>
+        </div>
+
+        <div class="contact-section">
+            <h2>Нарачајте веднаш!</h2>
+            <p class="contact-info">За нарачки и повеќе информации, јавете се или пишете ни на Инстаграм:</p>
+            
+            <a href="tel:+38975893104" class="btn">📞 075 893 104</a>
+            <a href="https://instagram.com/petrovska.h" target="_blank" class="btn btn-instagram">📸 @petrovska.h</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Домашни Кифлиња и Погачи — @petrovska.h. Сите права се задржани.</p>
+    </footer>
+
+</body>
+</html>
